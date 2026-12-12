@@ -18,7 +18,7 @@ all three target metrics:
 | recommendation top-1 hit rate      | ≥ 0.70     | 0.81 / 0.76                  |
 
 Persistence is the strongest method at the 1-hour horizon; LightGBM leads from
-2 h out. Full numbers and interpretation in [`FINDINGS.md`](FINDINGS.md); tables
+2 h out. Tables
 and the MAE-vs-horizon figure in [`results/`](results/).
 
 ## Pipeline
