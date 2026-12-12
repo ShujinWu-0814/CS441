@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Large / raw data (published on Hugging Face instead)
+data/arc.db
+data/arc.db-*
+data/backups/
+data/dataset_synth.csv
+data/dataset_current.csv
+
+# Logs and local run artifacts
+logs/
+results_frozen/
+models/*.joblib
+
+# Interaction/scaffolding — not part of the main pipeline
+fill_report.py
+make_synthetic.py
+hf_upload/
